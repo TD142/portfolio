@@ -33,7 +33,7 @@ const ROLES = [
 
 const Experience = () => (
   <FadeInSection>
-    <section className="experience" aria-labelledby="experience-heading">
+    <section className="experience" id="experience" aria-labelledby="experience-heading">
       <div className="experience__top">
         <h4 id="experience-heading">Experience</h4>
         <a className="experience__cv" href="/Thomas_Daley_CV.pdf" target="_blank" rel="noreferrer">

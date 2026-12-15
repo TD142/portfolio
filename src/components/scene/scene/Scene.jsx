@@ -31,8 +31,8 @@ const Scene = () => {
               Product-minded full-stack engineer · React, .NET, AWS and AI
             </p>
             <div className="scene__container__actions">
-              <a href="#work" className="scene__button scene__button--primary">
-                View work
+              <a href="#experience" className="scene__button scene__button--primary">
+                View experience
               </a>
               <a
                 href="/Thomas_Daley_CV.pdf"

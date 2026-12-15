@@ -39,15 +39,6 @@
       transition: transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
     }
 
-    &--contain {
-      background: #d9ded9;
-      img {
-        object-fit: contain;
-        padding: 18%;
-        // The logo file has a white background; multiply drops it into the tile.
-        mix-blend-mode: multiply;
-      }
-    }
   }
 
   &:hover &__image img {

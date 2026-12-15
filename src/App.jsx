@@ -10,8 +10,8 @@ function App() {
     <div className="app">
       <Scene />
       <About />
-      <Work />
       <Experience />
+      <Work />
       <Contact />
     </div>
   );

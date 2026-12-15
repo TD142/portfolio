@@ -1,6 +1,6 @@
 import FadeInSection from "../fade-in/FadeIn";
 import policyCopilot from "../../assets/images/policy-copilot-dashboard.jpg";
-import dermalog from "../../assets/images/dermalog-logo.png";
+import DermalogDiagram from "./DermalogDiagram";
 import omega from "../../assets/images/wave-animation.png";
 import "./Work.scss";
 
@@ -30,9 +30,7 @@ const PROJECTS = [
       "About 35 resources in Terraform, deployed from GitHub Actions over OIDC with no stored keys.",
     ],
     stack: ["Expo / React Native", "ASP.NET Core 9", "PostgreSQL", "AWS", "Terraform", "Claude"],
-    image: dermalog,
-    imageAlt: "Dermalog logo",
-    contain: true,
+    visual: <DermalogDiagram />,
     links: [{ label: "Code", href: "https://github.com/TD142/dermalog" }],
   },
   {
@@ -52,8 +50,8 @@ const PROJECTS = [
 
 const Project = ({ project }) => (
   <article className="project">
-    <div className={`project__image ${project.contain ? "project__image--contain" : ""}`}>
-      <img src={project.image} alt={project.imageAlt} loading="lazy" />
+    <div className="project__image">
+      {project.visual ?? <img src={project.image} alt={project.imageAlt} loading="lazy" />}
     </div>
     <div className="project__body">
       {project.label && <p className="project__label">{project.label}</p>}
@@ -83,9 +81,9 @@ const Project = ({ project }) => (
 );
 
 const Work = () => (
-  <section className="work" id="work" aria-labelledby="work-heading">
-    <h4 id="work-heading" className="work__header">
-      Work
+  <section className="work" id="projects" aria-labelledby="projects-heading">
+    <h4 id="projects-heading" className="work__header">
+      Projects
     </h4>
     {PROJECTS.map((project) => (
       <FadeInSection key={project.name}>
