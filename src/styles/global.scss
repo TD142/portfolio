@@ -2,11 +2,16 @@
 @use "./mixins" as *;
 @use "./typography" as *;
 
-.app {
-  overflow: scroll;
-  height: 100vh;
-  // Proximity, not mandatory: the Work section is taller than the screen and must scroll freely.
-  scroll-snap-type: y proximity;
+// The page scrolls normally: sections are different heights now, and snapping between them felt
+// half-on. Each section still fades in as it arrives.
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 .fade-in-section {
