@@ -121,6 +121,25 @@
   }
 }
 
+@keyframes hero-line {
+  0% {
+    width: 0;
+  }
+  48% {
+    width: 11rem;
+  }
+  100% {
+    width: 3rem;
+  }
+}
+
+// The hero has its own entrance, so it skips the page-wide section fade (which would hide the
+// line's first second).
+.fade-in-section:has(> .scene) {
+  opacity: 1;
+  transition: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .scene__line {
     display: none;
@@ -142,9 +161,10 @@
 }
 
 .is-visible {
+  // Sweeps out across the name's space during the wait, then settles to a short accent as the
+  // text opens beneath it.
   & > .scene .scene__line {
-    width: 5rem;
-    transition: width 1.1s cubic-bezier(0.65, 0, 0.35, 1) 0.25s;
+    animation: hero-line 2.7s cubic-bezier(0.65, 0, 0.35, 1) 0.05s forwards;
   }
 
   & > .scene .scene__container {
