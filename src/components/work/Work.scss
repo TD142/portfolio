@@ -148,9 +148,7 @@
   background: radial-gradient(circle at 50% 40%, #1d2a24, #0c0f0d 70%);
 
   &__phone {
-    // Sized by the frame's height, so the front phone clears the top and bottom at any width.
-    height: 84%;
-    width: auto;
+    width: 27%;
     // The recording's proportions (an iPhone screen); the stills crop slightly to match.
     aspect-ratio: 390 / 844;
     border-radius: 18px;
