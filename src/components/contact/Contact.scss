@@ -39,6 +39,24 @@
     & a > p {
       margin: 0;
     }
+
+    // Phones: an even 2x2 grid of pills.
+    @include flow {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.6rem;
+      width: min(20rem, 100%);
+      margin-top: 0.5rem;
+
+      & a {
+        text-align: center;
+        padding: 0.6rem 1.1rem;
+        border: 1px solid rgb(255 255 255 / 0.6);
+        border-radius: 999px;
+        text-decoration: none;
+        color: white;
+      }
+    }
   }
 
   @include flow {

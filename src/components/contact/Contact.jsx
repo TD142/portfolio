@@ -22,14 +22,14 @@ const Contact = () => {
               target="_blank"
               rel="noreferrer"
             >
-              <p>Linkedin</p>
+              <p>LinkedIn</p>
             </a>
             <a
               href="https://github.com/TD142"
               target="_blank"
               rel="noreferrer"
             >
-              <p>Github</p>
+              <p>GitHub</p>
             </a>
             <a
               href="/Thomas_Daley_CV.pdf"

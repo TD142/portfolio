@@ -17,6 +17,12 @@
     align-items: baseline;
     font-weight: 800;
     margin-bottom: 1.5rem;
+
+    @include flow {
+      &--continued .work__title {
+        display: none;
+      }
+    }
   }
 
   &__count {
@@ -138,6 +144,21 @@
       &:focus-visible {
         background-size: 100% 1px;
       }
+
+      @include flow {
+        padding: 0.55rem 1.1rem;
+        border: 1px solid rgb(255 255 255 / 0.6);
+        border-radius: 999px;
+        background: none;
+
+        &::after {
+          content: " ↗";
+        }
+      }
+    }
+
+    @include flow {
+      gap: 0.6rem;
     }
   }
 }
