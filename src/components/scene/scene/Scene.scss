@@ -10,7 +10,8 @@
   position: relative;
 
   &__container {
-    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
     color: white;
     position: absolute;
     left: 18%;
@@ -122,16 +123,16 @@
   }
 }
 
-// The name, role and buttons are readable at once (a short fade so they don't pop); the
-// wireframe carries the motion, fading in behind them.
 .is-visible {
   & > .scene .scene__container {
-    opacity: 1;
-    transition: opacity 0.3s ease-out;
+    max-height: 500px;
+
+    transition: max-height 1.2s ease-in;
+    transition-delay: 1.4s;
   }
 
   & .canvas {
     opacity: 1;
-    transition: opacity 1.2s ease-in-out 0.1s;
+    transition: opacity 1.4s ease-in;
   }
 }
