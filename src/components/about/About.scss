@@ -1,6 +1,8 @@
 @use "../../styles/mixins" as *;
 
 .about {
+  scroll-snap-align: start;
+  box-sizing: border-box;
   padding: 1rem 0;
   height: 100vh;
   border-radius: 2px;

@@ -11,3 +11,13 @@
     @content;
   }
 }
+
+// One full screen that the page snaps to on desktop (see global.scss). Content is centred in it.
+@mixin screen {
+  box-sizing: border-box;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  scroll-snap-align: start;
+}

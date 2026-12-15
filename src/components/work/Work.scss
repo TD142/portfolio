@@ -1,20 +1,40 @@
 @use "../../styles/mixins" as *;
 
 .work {
+  @include screen;
   color: white;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 4rem 1.25rem;
+  padding: 3rem 1.25rem;
 
   &__header {
-    margin-bottom: 2.5rem;
+    display: flex;
+    gap: 1rem;
+    align-items: baseline;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
   }
+
+  &__count {
+    font-weight: 400;
+    color: rgb(255 255 255 / 0.55);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
 
 .project {
   display: grid;
   gap: 1.75rem;
-  padding: 2.5rem 0;
+  padding: 2rem 0 0;
   border-top: 1px solid rgb(255 255 255 / 0.25);
 
   @include desktop {

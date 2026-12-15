@@ -2,8 +2,14 @@
 @use "./mixins" as *;
 @use "./typography" as *;
 
-// The page scrolls normally: sections are different heights now, and snapping between them felt
-// half-on. Each section still fades in as it arrives.
+// Each section is one screen, and on desktop the page snaps from one to the next. Phones scroll
+// freely: snapping fights touch momentum there.
+@media (min-width: 1024px) {
+  html {
+    scroll-snap-type: y mandatory;
+  }
+}
+
 html {
   scroll-behavior: smooth;
 }

@@ -80,15 +80,24 @@ const Project = ({ project }) => (
   </article>
 );
 
+/** Each project is its own screen, so the page snaps project by project on desktop. */
 const Work = () => (
-  <section className="work" id="projects" aria-labelledby="projects-heading">
-    <h4 id="projects-heading" className="work__header">
+  <section id="projects" aria-labelledby="projects-heading">
+    <h4 id="projects-heading" className="sr-only">
       Projects
     </h4>
-    {PROJECTS.map((project) => (
-      <FadeInSection key={project.name}>
-        <Project project={project} />
-      </FadeInSection>
+    {PROJECTS.map((project, index) => (
+      <div key={project.name} className="work">
+        <p className="work__header" aria-hidden="true">
+          Projects
+          <span className="work__count">
+            {String(index + 1).padStart(2, "0")} / {String(PROJECTS.length).padStart(2, "0")}
+          </span>
+        </p>
+        <FadeInSection>
+          <Project project={project} />
+        </FadeInSection>
+      </div>
     ))}
   </section>
 );
