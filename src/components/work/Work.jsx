@@ -1,7 +1,10 @@
 import FadeInSection from "../fade-in/FadeIn";
-import policyCopilot from "../../assets/images/policy-copilot-dashboard.jpg";
+import policyCopilotPoster from "../../assets/images/policy-copilot-poster.jpg";
+import policyCopilotVideo from "../../assets/videos/policy-copilot.mp4";
+import omegaPoster from "../../assets/images/omega-poster.jpg";
+import omegaVideo from "../../assets/videos/omega.mp4";
+import LoopVideo from "./LoopVideo";
 import DermalogPhones from "./DermalogPhones";
-import omega from "../../assets/images/wave-animation.png";
 import "./Work.scss";
 
 const PROJECTS = [
@@ -16,8 +19,13 @@ const PROJECTS = [
       "Word in, Word out: a from-scratch .docx importer and exporter around a TipTap editor, plus an MCP server so Claude can work with your policies.",
     ],
     stack: ["React", "TypeScript", "Fastify", "PostgreSQL", "TipTap", "Claude on Bedrock", "MCP"],
-    image: policyCopilot,
-    imageAlt: "Policy Copilot dashboard: policies with their Annex A coverage, gaps and recent activity",
+    visual: (
+      <LoopVideo
+        src={policyCopilotVideo}
+        poster={policyCopilotPoster}
+        label="Policy Copilot: the dashboard, a policy with its cited paragraphs highlighted, and Annex A coverage"
+      />
+    ),
     links: [{ label: "Code", href: "https://github.com/TD142/policy-copilot" }],
   },
   {
@@ -39,8 +47,13 @@ const PROJECTS = [
       "An audio visualiser built in React with Three.js and the Web Audio API. The visuals react to triggered clips, which can be combined in endless ways.",
     points: [],
     stack: ["React", "Three.js", "Web Audio API", "Node.js"],
-    image: omega,
-    imageAlt: "OMEGA audio visualiser",
+    visual: (
+      <LoopVideo
+        src={omegaVideo}
+        poster={omegaPoster}
+        label="OMEGA: clips triggered from the pad grid, with visuals reacting to the audio in three modes"
+      />
+    ),
     links: [
       { label: "Code", href: "https://github.com/TD142/thomas-daley-capstone-client" },
       { label: "Site", href: "https://prayer-omega.vercel.app/" },

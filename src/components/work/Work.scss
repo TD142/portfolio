@@ -50,7 +50,8 @@
     aspect-ratio: 16 / 10;
     background: #111;
 
-    img {
+    img,
+    video {
       display: block;
       width: 100%;
       height: 100%;
@@ -61,7 +62,8 @@
 
   }
 
-  &:hover &__image img {
+  &:hover &__image > img,
+  &:hover &__image > video {
     transform: scale(1.02);
   }
 
@@ -147,7 +149,8 @@
 
   &__phone {
     width: 27%;
-    aspect-ratio: 345 / 689;
+    // The recording's proportions (an iPhone screen); the stills crop slightly to match.
+    aspect-ratio: 390 / 844;
     border-radius: 18px;
     overflow: hidden;
     border: 3px solid #2b2f2d;
@@ -156,11 +159,13 @@
     transform: scale(0.88);
     opacity: 0.85;
 
-    img {
+    img,
+    video {
       display: block;
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: top;
     }
 
     &--front {
