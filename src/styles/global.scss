@@ -26,4 +26,8 @@ html {
 .fade-in-section.is-visible {
   opacity: 1 !important;
   transition: opacity 1s ease-in;
+
+  @media (max-width: 1023px) {
+    transition: opacity 0.6s ease-out;
+  }
 }

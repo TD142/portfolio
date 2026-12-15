@@ -14,6 +14,9 @@
     border-top: 1px solid white;
     border-right: 1px solid white;
     max-width: 20rem;
+    // Keep the photo's own proportions; never let the flex column squeeze it.
+    height: auto;
+    flex-shrink: 0;
   }
 
   &__outer__container {

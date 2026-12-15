@@ -101,13 +101,13 @@ const Work = () => (
     </h4>
     {PROJECTS.map((project, index) => (
       <div key={project.name} className="work">
-        <p className="work__header" aria-hidden="true">
-          Projects
-          <span className="work__count">
-            {String(index + 1).padStart(2, "0")} / {String(PROJECTS.length).padStart(2, "0")}
-          </span>
-        </p>
         <FadeInSection>
+          <p className="work__header" aria-hidden="true">
+            Projects
+            <span className="work__count">
+              {String(index + 1).padStart(2, "0")} / {String(PROJECTS.length).padStart(2, "0")}
+            </span>
+          </p>
           <Project project={project} />
         </FadeInSection>
       </div>
