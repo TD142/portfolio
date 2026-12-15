@@ -44,7 +44,7 @@ const PROJECTS = [
   {
     name: "OMEGA",
     summary:
-      "An audio visualiser built in React with Three.js and the Web Audio API. The visuals react to triggered clips, which can be combined in endless ways.",
+      "An audio visualiser built in React with Three.js and the Web Audio API. The visuals react to triggered clips, which can be combined in endless ways. My BrainStation capstone (2022), built before AI coding tools.",
     points: [],
     stack: ["React", "Three.js", "Web Audio API", "Node.js"],
     visual: (
