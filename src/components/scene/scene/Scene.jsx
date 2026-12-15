@@ -1,4 +1,4 @@
-import { Canvas } from "react-three-fiber";
+import { Canvas } from "@react-three/fiber";
 import { OrbitControls } from "@react-three/drei";
 import { Suspense, useEffect, useState } from "react";
 import MainAnimation from "../main-animation/MainAnimation";
