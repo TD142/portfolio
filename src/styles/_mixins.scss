@@ -12,6 +12,13 @@
   }
 }
 
+// Below the snapping width (1024px, see global.scss): sections flow at their natural height.
+@mixin flow {
+  @media (max-width: 1023px) {
+    @content;
+  }
+}
+
 // One full screen that the page snaps to on desktop (see global.scss). Content is centred in it.
 @mixin screen {
   box-sizing: border-box;
@@ -20,4 +27,19 @@
   flex-direction: column;
   justify-content: center;
   scroll-snap-align: start;
+
+  @include flow {
+    min-height: 0;
+    justify-content: flex-start;
+  }
+}
+
+// A section label with a thin rule under it, as Experience and Projects use.
+@mixin section-label {
+  margin: 0 0 1.5rem;
+  padding-bottom: 1rem;
+  font-weight: 800;
+  text-align: left;
+  text-decoration: none;
+  border-bottom: 1px solid rgb(255 255 255 / 0.25);
 }

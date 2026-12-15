@@ -27,6 +27,18 @@
       grid-template-columns: repeat(7, 1fr);
     }
   }
+
+  @include flow {
+    margin: 2rem 0 0;
+
+    &__container > h4 {
+      @include section-label;
+    }
+
+    &__grid {
+      padding: 0;
+    }
+  }
 }
 
 .skill-tile {
@@ -68,4 +80,5 @@
     opacity: 1;
     transform: translateY(0);
   }
+
 }

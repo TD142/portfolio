@@ -61,4 +61,25 @@
       width: 50%;
     }
   }
+
+  // Phones: the boxed frame becomes the same label-and-rule divider as the other sections.
+  @include flow {
+    height: auto;
+    padding: 3rem 1.25rem 1rem;
+
+    &__container {
+      border: 0;
+      margin: 0;
+      text-align: left;
+
+      & > h4 {
+        @include section-label;
+      }
+    }
+
+    &__text {
+      margin: 0 0 1rem;
+      line-height: 1.6;
+    }
+  }
 }
