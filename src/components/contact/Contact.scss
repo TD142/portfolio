@@ -43,6 +43,6 @@
 
   @include flow {
     height: auto;
-    padding: 4rem 1.25rem 5rem;
+    padding: $flow-gap 1.25rem calc($flow-gap * 2);
   }
 }

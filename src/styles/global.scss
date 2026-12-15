@@ -26,8 +26,13 @@ html {
 .fade-in-section.is-visible {
   opacity: 1 !important;
   transition: opacity 1s ease-in;
+}
 
-  @media (max-width: 1023px) {
-    transition: opacity 0.6s ease-out;
+// Phones: sections are taller than the screen, so whole-section fades don't suit them.
+// Content is simply there (the hero keeps its own intro, which keys off .is-visible).
+@media (max-width: 1023px) {
+  .fade-in-section {
+    opacity: 1;
+    transition: none;
   }
 }

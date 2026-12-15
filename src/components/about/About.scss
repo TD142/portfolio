@@ -65,7 +65,7 @@
   // Phones: the boxed frame becomes the same label-and-rule divider as the other sections.
   @include flow {
     height: auto;
-    padding: 3rem 1.25rem 1rem;
+    padding: $flow-gap 1.25rem;
 
     &__container {
       border: 0;

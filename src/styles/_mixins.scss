@@ -12,6 +12,9 @@
   }
 }
 
+// Space above and below each section on phones (so the gap between two sections is twice this).
+$flow-gap: 2.5rem;
+
 // Below the snapping width (1024px, see global.scss): sections flow at their natural height.
 @mixin flow {
   @media (max-width: 1023px) {
