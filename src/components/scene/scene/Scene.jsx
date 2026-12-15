@@ -22,11 +22,27 @@ const Scene = () => {
         <div>
           <div className="scene__container">
             <h1 className="scene__container__top-text">Thomas Daley</h1>
-            <h1 className="scene__container__bottom-text">
+            <p className="scene__container__bottom-text">
               <TextTransition springConfig={presets.wobbly}>
                 {words[index % words.length]}
               </TextTransition>
-            </h1>
+            </p>
+            <p className="scene__container__role">
+              Product-minded full-stack engineer · React, .NET, AWS and AI
+            </p>
+            <div className="scene__container__actions">
+              <a href="#work" className="scene__button scene__button--primary">
+                View work
+              </a>
+              <a
+                href="/Thomas_Daley_CV.pdf"
+                target="_blank"
+                rel="noreferrer"
+                className="scene__button"
+              >
+                Download CV
+              </a>
+            </div>
           </div>
 
           <div className="canvas">

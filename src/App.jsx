@@ -1,6 +1,7 @@
 import Scene from "./components/scene/scene/Scene";
 import About from "./components/about/About";
-import PortfolioOmega from "./components/portfolio-omega/PortfolioOmega";
+import Work from "./components/work/Work";
+import Experience from "./components/experience/Experience";
 import Contact from "./components/contact/Contact";
 import "./styles/global.scss";
 
@@ -9,7 +10,8 @@ function App() {
     <div className="app">
       <Scene />
       <About />
-      <PortfolioOmega />
+      <Work />
+      <Experience />
       <Contact />
     </div>
   );

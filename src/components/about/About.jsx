@@ -9,9 +9,11 @@ const About = () => {
         <div className="about__container">
           <h4>About</h4>
           <p className="about__text">
-            Frontend-leaning full-stack engineer with 4+ years building
-            production apps in React, Angular, and .NET. I care about scalable
-            UI systems, clean APIs, and shipping features end-to-end.
+            Product-minded full-stack engineer (React, Angular, ASP.NET Core,
+            AWS) with 4+ years building production web apps: document editors,
+            dashboards, component libraries, integrations, AI features and the
+            infrastructure behind them. I take features from user problem to
+            release, working independently in remote teams.
           </p>
           <p className="about__text">
             My background in music shaped how I work — both fields take a
