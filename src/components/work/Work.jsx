@@ -1,6 +1,6 @@
 import FadeInSection from "../fade-in/FadeIn";
 import policyCopilot from "../../assets/images/policy-copilot-dashboard.jpg";
-import DermalogDiagram from "./DermalogDiagram";
+import DermalogPhones from "./DermalogPhones";
 import omega from "../../assets/images/wave-animation.png";
 import "./Work.scss";
 
@@ -30,7 +30,7 @@ const PROJECTS = [
       "About 35 resources in Terraform, deployed from GitHub Actions over OIDC with no stored keys.",
     ],
     stack: ["Expo / React Native", "ASP.NET Core 9", "PostgreSQL", "AWS", "Terraform", "Claude"],
-    visual: <DermalogDiagram />,
+    visual: <DermalogPhones />,
     links: [{ label: "Code", href: "https://github.com/TD142/dermalog" }],
   },
   {
