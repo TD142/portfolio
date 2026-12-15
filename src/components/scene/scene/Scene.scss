@@ -29,7 +29,8 @@
     height: 1px;
     width: 0;
     margin-top: -0.9rem;
-    background: rgb(255 255 255 / 0.55);
+    // The wireframe's colour (lightblue, thinned on black), so the two read as one object.
+    background: rgb(173 216 230 / 0.6);
   }
 
   &__container {
@@ -174,8 +175,9 @@
     transition-delay: 1.4s;
   }
 
+  // After the line has drawn: the wireframe fades in as the text opens.
   & .canvas {
     opacity: 1;
-    transition: opacity 1.4s ease-in;
+    transition: opacity 1.4s ease-in-out 1.1s;
   }
 }
