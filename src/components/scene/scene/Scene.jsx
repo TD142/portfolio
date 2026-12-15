@@ -20,6 +20,7 @@ const Scene = () => {
     <FadeInSection>
       <div className="scene">
         <div>
+          <span className="scene__line" aria-hidden="true" />
           <div className="scene__container">
             <h1 className="scene__container__top-text">Thomas Daley</h1>
             <p className="scene__container__bottom-text">
