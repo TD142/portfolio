@@ -45,6 +45,8 @@
       img {
         object-fit: contain;
         padding: 18%;
+        // The logo file has a white background; multiply drops it into the tile.
+        mix-blend-mode: multiply;
       }
     }
   }
