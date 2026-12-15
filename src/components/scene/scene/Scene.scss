@@ -114,6 +114,41 @@
   margin-top: 1.5rem;
 }
 
+// Phones: the two main actions side by side at equal widths, the CV as a text link beneath.
+@media (max-width: 719px) {
+  .scene__container__actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem;
+    max-width: 21rem;
+  }
+
+  .scene__button {
+    text-align: center;
+    padding: 0.65rem 0.5rem;
+    // Scales down on the narrowest phones so both buttons fit side by side.
+    font-size: clamp(0.8rem, 3.6vw, 0.95rem);
+    white-space: nowrap;
+  }
+
+  .scene__button.scene__button--cv {
+    grid-column: 1 / -1;
+    justify-self: start;
+    padding: 0.35rem 0;
+    border: 0;
+    font-weight: 400;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    color: rgb(255 255 255 / 0.8);
+
+    &:hover,
+    &:focus-visible {
+      background: none;
+      color: white;
+    }
+  }
+}
+
 .scene__button {
   color: white;
   font-weight: 600;

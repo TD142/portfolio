@@ -32,7 +32,7 @@ const Scene = () => {
               Product-minded full-stack engineer · React, .NET, AWS and AI
             </p>
             <p className="scene__container__availability">
-              Available for remote roles and contracts from January 2027
+              Available for remote roles and contracts from January 2027
             </p>
             <div className="scene__container__actions">
               <a href="#experience" className="scene__button scene__button--primary">
@@ -45,7 +45,7 @@ const Scene = () => {
                 href="/Thomas_Daley_CV.pdf"
                 target="_blank"
                 rel="noreferrer"
-                className="scene__button"
+                className="scene__button scene__button--cv"
               >
                 Download CV
               </a>
