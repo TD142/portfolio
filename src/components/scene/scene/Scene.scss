@@ -14,6 +14,12 @@
     position: absolute;
     left: 18%;
     top: 40%;
+
+    // Phones: the text block is centred, with equal space either side.
+    // (No transform: the line's width animates, and its left edge must stay with the text.)
+    @media (max-width: 719px) {
+      left: max(1.5rem, calc(50% - 10.5rem));
+    }
     @include tablet {
       top: 45%;
       left: 25%;
@@ -39,6 +45,11 @@
     color: white;
     right: 0;
     padding-right: 1rem;
+
+    @media (max-width: 719px) {
+      right: max(1.5rem, calc(50% - 10.5rem));
+      padding-right: 0;
+    }
     &__top-text {
       -webkit-text-stroke: 2px;
       font-weight: 600;
