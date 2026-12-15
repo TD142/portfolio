@@ -5,7 +5,7 @@ import FadeInSection from "../fade-in/FadeIn";
 const Contact = () => {
   return (
     <FadeInSection>
-      <div className="contact">
+      <div className="contact" id="contact">
         <img src={contactImage} alt="contact logo" />
         <div className="contact__outer__container">
           <h4 className="contact__header">Contact</h4>

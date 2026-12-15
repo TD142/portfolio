@@ -38,6 +38,7 @@
     overflow: hidden;
     color: white;
     right: 0;
+    padding-right: 1rem;
     &__top-text {
       -webkit-text-stroke: 2px;
       font-weight: 600;
@@ -83,6 +84,26 @@
   @include tablet {
     font-size: 1.1rem;
     max-width: 30rem;
+  }
+}
+
+.scene__container__availability {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin: 0.6rem 0 0;
+  font-size: 0.9rem;
+  color: rgb(255 255 255 / 0.75);
+
+  &::before {
+    content: "";
+    width: 0.45rem;
+    height: 0.45rem;
+    border-radius: 50%;
+    background: lightblue;
+    flex: none;
+    // Centred on the first line when the text wraps.
+    margin-top: 0.45em;
   }
 }
 

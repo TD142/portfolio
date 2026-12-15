@@ -23,17 +23,23 @@ const Scene = () => {
           <span className="scene__line" aria-hidden="true" />
           <div className="scene__container">
             <h1 className="scene__container__top-text">Thomas Daley</h1>
-            <p className="scene__container__bottom-text">
+            <div className="scene__container__bottom-text">
               <TextTransition springConfig={presets.wobbly}>
                 {words[index % words.length]}
               </TextTransition>
-            </p>
+            </div>
             <p className="scene__container__role">
               Product-minded full-stack engineer · React, .NET, AWS and AI
+            </p>
+            <p className="scene__container__availability">
+              Available for remote roles and contracts from January 2027
             </p>
             <div className="scene__container__actions">
               <a href="#experience" className="scene__button scene__button--primary">
                 View experience
+              </a>
+              <a href="#contact" className="scene__button">
+                Get in touch
               </a>
               <a
                 href="/Thomas_Daley_CV.pdf"
