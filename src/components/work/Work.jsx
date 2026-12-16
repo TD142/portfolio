@@ -18,7 +18,7 @@ const PROJECTS = [
       "An eval suite in CI measures accuracy, including whether accepted suggestions actually close the gap.",
       "Word in, Word out: a from-scratch .docx importer and exporter around a TipTap editor, plus an MCP server so Claude can work with your policies.",
     ],
-    stack: ["React", "TypeScript", "Fastify", "PostgreSQL", "TipTap", "Claude on Bedrock", "MCP"],
+    stack: ["React", "TypeScript", "Node.js", "Fastify", "PostgreSQL", "TipTap", "Claude on Bedrock", "MCP"],
     visual: (
       <LoopVideo
         src={policyCopilotVideo}
@@ -31,7 +31,7 @@ const PROJECTS = [
   {
     name: "Dermalog",
     summary:
-      "A skin-condition tracker: photos of an area over time, a journal in plain English, and AI that says what's actually changing.",
+      "A mobile app for tracking skin conditions: photos of an area over time, a journal in plain English, and AI that says what's actually changing.",
     points: [
       "Claude vision compares two photos into a structured, observational diff; journal entries become structured tags through tool use.",
       "Deployed on AWS: ASP.NET Core on ECS Fargate, RDS, S3 with pre-signed uploads, and Bedrock through a scoped role.",
